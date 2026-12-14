@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TraceVision</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #f8edf5, #e3f2ff);
+            color: #17243d;
+            margin: 0;
+            padding: 60px 20px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 56px;
+            color: #123b91;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            margin-top: 20px;
+            border: 1px solid #dce2ec;
+        }
+
+        .button {
+            display: inline-block;
+            background: #123b91;
+            color: white;
+            padding: 16px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        p, li {
+            line-height: 1.7;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+<main>
+
+    <h1>TraceVision</h1>
+    <h3>Image Forensics Lab · Detect. Localize. Investigate.</h3>
+
+    <p>AI-Based Image Forgery Detection and Manipulation Localization</p>
+
+    <div class="card">
+        <h2>Interactive Demonstration</h2>
+        <p>Analyse images, identify suspected manipulated regions and compare three trained AI models.</p>
+
+        <a class="button"
+           href="https://bbe846f6783f09c314.gradio.live"
+           target="_blank"
+           rel="noopener noreferrer">
+            Launch TraceVision
+        </a>
+
+        <p class="note">
+            Live analysis is available while the project team's
+            demonstration server is running. If the application is
+            offline, contact the project team.
+            Do not upload confidential images.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Our Models</h2>
+
+        <h3>Model 1 — Baseline</h3>
+        <p>RGB U-Net with a ResNet-18 encoder.</p>
+
+        <h3>Model 2 — Primary Model</h3>
+        <p>Dual-stream U-Net combining RGB and forensic noise features.</p>
+
+        <h3>Model 3 — JPEG Robustness</h3>
+        <p>Dual-stream U-Net trained with JPEG augmentation.</p>
+    </div>
+
+    <div class="card">
+        <h2>How to Test</h2>
+        <ol>
+            <li>Launch TraceVision.</li>
+            <li>Upload an authentic or manipulated image.</li>
+            <li>Select a model and run analysis.</li>
+            <li>Compare all three models.</li>
+            <li>Experiment with JPEG compression.</li>
+            <li>Explore Sandbox and Model Info.</li>
+        </ol>
+    </div>
+
+    <footer>
+        SOF106 Artificial Intelligence | Xiamen University Malaysia
+        <br><br>
+        Academic research prototype.
+        Predictions are experimental and not proof of authenticity.
+    </footer>
+
+</main>
+</body>
+</html>
+
